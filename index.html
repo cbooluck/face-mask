@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Face Detection Demo</title>
+</head>
+<body>
+  <h1>Face Detection (face-api.js)</h1>
+
+  <!-- Upload image -->
+  <input id="imageUpload" type="file" accept="image/*" />
+
+  <!-- Where the image will be shown -->
+  <div style="position: relative; display: inline-block;">
+    <img id="inputImage" />
+    <canvas id="overlay" style="position: absolute; left: 0; top: 0;"></canvas>
+  </div>
+
+  <!-- Load face-api.js (CDN or local) -->
+  <!-- CDN version: -->
+  <!-- <script defer src="https://unpkg.com/face-api.js"></script> -->
+
+  <!-- Local version: -->
+  <script defer src="./face-api.js"></script>
+
+  <!-- Your own script -->
+  <script defer src="./script.js"></script>
+</body>
+</html>
